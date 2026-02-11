@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML CSS Basics Tutorial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+        }
+
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #ffffff;
+        }
+
+        header {
+            background-color: #03054d;
+            color: #fff;
+
+            padding: 20px;
+
+            text-align: center;
+
+            font-size: 26px;
+
+        }
+
+        nav {
+            background-color: #2617c8;
+            padding: 10px;
+
+            text-align: center;
+        }
+
+        a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 18px;
+        }
+
+       #fn-label {
+            color: rgb(0, 0, 0);
+        }
+
+        .container {
+            padding: 20px;
+            color: #333;
+
+        }
+
+        #fn {
+            color: rgb(0, 0, 0);
+        }
+
+        form > hr:first-of-type {
+            margin-top: 18px;
+            margin-bottom: 18px;
+            border: none;
+            height: 1px;
+            background: #868686;
+        }
+
+        form > hr:last-of-type {
+            margin-top: 30px;
+            margin-bottom: 18px;
+            border: none;
+            height: 1px;
+            background: #868686;
+        }
+
+    </style>
+
+    <link rel="stylesheet" href="form-style.css">
+    <link rel="stylesheet" href="table-style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>HTML CSS Basics Tutorial</h1>
+    </header>
+
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Login</a>
+        <a href="#">Register</a>
+        <a href="#">Contact</a>
+    </nav>
+
+
+    <main>
+
+        <form>
+            <h3>Registration Form</h3>
+            <p>Please fill in this form to register.</p>
+            <hr />
+
+            <label id="fn-label" for="fn"><b>First Name</b></label>
+            <input type="text" id="fn" placeholder="Enter First Name" name="firstName" required /><br />
+
+            <label for="ln"><b>Last Name</b></label>
+            <input type="text" id="ln" placeholder="Enter Last Name" name="lastName" required /><br />
+
+            <label for="email"><b>Email</b></label>
+            <input type="email" id="email" placeholder="Enter Email" name="email" required /><br />
+
+            <label for="course">Course</label>
+            <select id="course" name="course">
+                <option value="1">Java</option>
+                <option value="2">C#</option>
+                <option value="3">Python</option>
+            </select><br />
+
+            <label for="description">Subject</label>
+            <textarea id="description" name="description" placeholder="Enter subject details here..."></textarea><br />
+
+            <hr />
+            <br />
+
+            <button type="submit">Register</button>
+        </form>
+
+        <hr />
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                    <th colspan="2">Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Mehrdad</td>
+                    <td>Javan</td>
+                    <td>
+                        <button type="submit">Edit</button>
+                    </td>
+                    <td>
+                        <button type="submit" class="delete-btn">Delete</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Simon</td>
+                    <td>Elbrink</td>
+                    <td>
+                        <button type="submit">Edit</button>
+                    </td>
+                    <td>
+                        <button type="submit" class="delete-btn">Delete</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <footer>Copyright &copy; 2023 Lexicon</footer>
+</body>
+
+</html>
